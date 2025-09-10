@@ -1,0 +1,110 @@
+.key-areas {
+    background: linear-gradient(rgba(255, 255, 255, 0.95), rgba(255, 255, 255, 0.95)), url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" fill="%23f0f8ff"/></svg>');
+    background-size: cover;
+    padding: 80px 0;
+}
+
+.key-areas-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.key-areas-header h2 {
+    background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #a855f7 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-size: 3rem;
+    font-weight: 900;
+    margin-bottom: 40px;
+    display: inline-block;
+    letter-spacing: 3px;
+    text-align: center;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+    text-transform: uppercase;
+    font-family: 'Arial Black', Arial, sans-serif;
+}
+
+
+.thrust-areas-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.thrust-item {
+    display: flex;
+    align-items: center;
+    padding: 15px 20px;
+    background: rgba(59, 130, 246, 0.05);
+    border-radius: 10px;
+    border-left: 4px solid #3b82f6;
+    transition: all 0.3s ease;
+}
+
+.thrust-item:hover {
+    background: rgba(59, 130, 246, 0.1);
+    transform: translateX(10px);
+}
+
+.thrust-arrow {
+    color: #3b82f6;
+    font-size: 1.2rem;
+    margin-right: 15px;
+    font-weight: bold;
+}
+
+.thrust-text {
+    color: #333;
+    font-size: 1.1rem;
+    font-weight: 500;
+    line-height: 1.4;
+}
+
+@media (max-width: 768px) {
+    .key-areas {
+        padding: 60px 0;
+    }
+
+    .thrust-item {
+        padding: 12px 15px;
+    }
+
+    .thrust-text {
+        font-size: 1rem;
+    }
+
+    .key-areas-header h2 {
+        font-size: 1.5rem;
+        padding: 12px 25px;
+    }
+}
+
+@media (max-width: 480px) {
+    .key-areas {
+        padding: 40px 0;
+    }
+
+    .thrust-item {
+        padding: 10px 12px;
+        border-left: 3px solid #3b82f6;
+    }
+
+    .thrust-arrow {
+        font-size: 1rem;
+        margin-right: 10px;
+    }
+
+    .thrust-text {
+        font-size: 0.9rem;
+        line-height: 1.3;
+    }
+
+    .key-areas-header h2 {
+        font-size: 1.3rem;
+        padding: 10px 20px;
+    }
+}
